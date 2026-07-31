@@ -1,0 +1,21 @@
+# Spring Boot / Java için
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.class
+*.jar
+*.war
+#src/main/resources/application.properties
+src/main/resources/application.properties
+# Frontend için (Node.js/React vb.)
+foyy-frontend/node_modules/
+foyy-frontend/dist/
+foyy-frontend/build/
+foyy-frontend/.next/
+
+# IDE ve İşletim Sistemi dosyaları
+.vscode/
+.idea/
+*.DS_Store
+
